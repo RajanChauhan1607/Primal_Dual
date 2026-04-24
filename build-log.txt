@@ -1,0 +1,13 @@
+
+> primal-dual@0.0.0 build
+> vite build
+
+[36mvite v8.0.3 [32mbuilding client environment for production...[36m[39m
+[2Ktransforming...✓ 2128 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:   0.29 kB
+dist/assets/index-w-1x0fI4.css   13.45 kB │ gzip:   3.57 kB
+dist/assets/index-BEfl_FCj.js   330.87 kB │ gzip: 105.81 kB
+
+[32m✓ built in 659ms[39m

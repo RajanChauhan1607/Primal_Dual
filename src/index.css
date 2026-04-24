@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-100 font-sans antialiased;
+    background-image: radial-gradient(circle at top, #1a1a24 0%, #0a0a0c 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface/80 backdrop-blur-md border border-surfaceBorder shadow-xl;
+  }
+  
+  .glass-button {
+    @apply bg-surface hover:bg-white/10 transition-colors border border-surfaceBorder rounded-md text-gray-200;
+  }
+}
